@@ -1,0 +1,123 @@
+{
+	"archetypes": [
+		{
+			"id": "family",
+			"role": "家人",
+			"weight": 14,
+			"color": "#e8b460",
+			"initial_opinion": 30,
+			"traits": {
+				"kindness": [55, 85],
+				"ambition": [20, 60],
+				"risk": [15, 55],
+				"charm": [35, 70]
+			},
+			"lifespan": [72, 100],
+			"health": [70, 95],
+			"mood": [45, 80],
+			"wealth": [20, 70]
+		},
+		{
+			"id": "friend",
+			"role": "挚友",
+			"weight": 16,
+			"color": "#6bb7d9",
+			"initial_opinion": 20,
+			"traits": {
+				"kindness": [50, 85],
+				"ambition": [30, 70],
+				"risk": [35, 75],
+				"charm": [45, 80]
+			},
+			"lifespan": [68, 98],
+			"health": [65, 95],
+			"mood": [50, 85],
+			"wealth": [15, 70]
+		},
+		{
+			"id": "classmate",
+			"role": "同窗",
+			"weight": 14,
+			"color": "#8aa69a",
+			"initial_opinion": 5,
+			"traits": {
+				"kindness": [40, 75],
+				"ambition": [40, 80],
+				"risk": [25, 65],
+				"charm": [35, 75]
+			},
+			"lifespan": [70, 100],
+			"health": [65, 95],
+			"mood": [45, 80],
+			"wealth": [15, 65]
+		},
+		{
+			"id": "neighbor",
+			"role": "邻里",
+			"weight": 16,
+			"color": "#9bbf8f",
+			"initial_opinion": 5,
+			"traits": {
+				"kindness": [45, 80],
+				"ambition": [20, 55],
+				"risk": [20, 50],
+				"charm": [35, 70]
+			},
+			"lifespan": [70, 100],
+			"health": [60, 95],
+			"mood": [45, 80],
+			"wealth": [10, 60]
+		},
+		{
+			"id": "rival",
+			"role": "对手",
+			"weight": 8,
+			"color": "#d96b6b",
+			"initial_opinion": -15,
+			"traits": {
+				"kindness": [20, 55],
+				"ambition": [60, 95],
+				"risk": [40, 85],
+				"charm": [40, 80]
+			},
+			"lifespan": [65, 95],
+			"health": [60, 90],
+			"mood": [35, 70],
+			"wealth": [20, 80]
+		},
+		{
+			"id": "mentor",
+			"role": "贵人",
+			"weight": 6,
+			"color": "#d9c46b",
+			"initial_opinion": 10,
+			"traits": {
+				"kindness": [60, 90],
+				"ambition": [45, 80],
+				"risk": [20, 55],
+				"charm": [50, 85]
+			},
+			"lifespan": [72, 102],
+			"health": [65, 95],
+			"mood": [55, 85],
+			"wealth": [35, 90]
+		},
+		{
+			"id": "stranger",
+			"role": "过客",
+			"weight": 12,
+			"color": "#7b8f91",
+			"initial_opinion": 0,
+			"traits": {
+				"kindness": [30, 70],
+				"ambition": [30, 70],
+				"risk": [25, 65],
+				"charm": [30, 70]
+			},
+			"lifespan": [65, 95],
+			"health": [55, 90],
+			"mood": [40, 75],
+			"wealth": [10, 60]
+		}
+	]
+}

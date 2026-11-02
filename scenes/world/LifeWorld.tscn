@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/life_world.gd" id="1_world"]
+[ext_resource type="PackedScene" path="res://scenes/world/Player.tscn" id="2_player"]
+
+[node name="LifeWorld" type="Node2D"]
+script = ExtResource("1_world")
+
+[node name="Player" parent="." instance=ExtResource("2_player")]

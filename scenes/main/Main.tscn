@@ -1,0 +1,30 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/world/LifeWorld.tscn" id="2_world"]
+[ext_resource type="PackedScene" path="res://scenes/ui/HUD.tscn" id="3_hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/EventCard.tscn" id="4_event"]
+[ext_resource type="PackedScene" path="res://scenes/ui/LeaderboardPanel.tscn" id="5_leader"]
+[ext_resource type="PackedScene" path="res://scenes/ui/DeathSummary.tscn" id="6_death"]
+[ext_resource type="PackedScene" path="res://scenes/ui/StartScreen.tscn" id="7_start"]
+[ext_resource type="PackedScene" path="res://scenes/ui/NpcPanel.tscn" id="8_npc"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="LifeWorld" parent="." instance=ExtResource("2_world")]
+
+[node name="UILayer" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="HUD" parent="UILayer" instance=ExtResource("3_hud")]
+
+[node name="NpcPanel" parent="UILayer" instance=ExtResource("8_npc")]
+
+[node name="EventCard" parent="UILayer" instance=ExtResource("4_event")]
+
+[node name="LeaderboardPanel" parent="UILayer" instance=ExtResource("5_leader")]
+
+[node name="DeathSummary" parent="UILayer" instance=ExtResource("6_death")]
+
+[node name="StartScreen" parent="UILayer" instance=ExtResource("7_start")]

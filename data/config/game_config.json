@@ -1,0 +1,65 @@
+{
+	"seconds_per_year": 60.0,
+	"event_timeout_seconds": 45.0,
+	"event_chance": 0.9,
+	"event_guarantee_gap": 2,
+	"first_event_guaranteed": true,
+	"consequence_event_chance": 0.75,
+	"npc_ripple_chance": 0.15,
+	"tag_heat_weight": 0.06,
+	"tag_heat_bonus_cap": 1.5,
+	"npc_count": 50,
+	"npc_replenish": true,
+	"npc_beat_chance": 0.38,
+	"social_tick_chance": 0.28,
+	"talk_opinion_gain": 1,
+	"leaderboard_size": 20,
+	"lifespan": {
+		"base": 72,
+		"constitution_weight": 0.26,
+		"karma_weight": 0.1,
+		"random_min": 2,
+		"random_max": 12,
+		"min": 35,
+		"max": 120
+	},
+	"drift": {
+		"health_decline_start_age": 18,
+		"health_decline_per_year": 1.1,
+		"constitution_factor": 0.5,
+		"mood_revert_speed": 1.2
+	},
+	"mortality": {
+		"low_health_threshold": 35,
+		"low_health_drain_per_year": 2.5,
+		"accident_base_chance": 0.001,
+		"accident_age_start": 45,
+		"accident_age_chance": 0.0002,
+		"accident_health_start": 50,
+		"accident_health_chance": 0.0018,
+		"event_damage_multiplier": 1.35
+	},
+	"peril": {
+		"risk_multiplier": 1.0,
+		"hazard_bonus_per_match": 0.6,
+		"fragile_age_factor": 1.25,
+		"fragile_age_young": 6,
+		"fragile_age_old": 65,
+		"risk_cap": 0.85,
+		"hazard_max": 12,
+		"grudge_opinion": -40,
+		"grudge_refresh_years": 3
+	},
+	"npc_drift": {
+		"health_decline_start_age": 50,
+		"health_decline_per_year": 0.6
+	},
+	"start_stats": {
+		"health": 82,
+		"constitution": 55,
+		"wealth": 35,
+		"mood": 70,
+		"reputation": 15,
+		"karma": 50
+	}
+}

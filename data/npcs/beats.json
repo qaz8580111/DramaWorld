@@ -1,0 +1,240 @@
+{
+	"beats": [
+		{
+			"id": "beat_school",
+			"title": "启蒙",
+			"text": "{name}开始读书识字，第一次看见了村庄以外的世界。",
+			"age_min": 4,
+			"age_max": 12,
+			"weight": 10,
+			"effects": {"mood": 3, "flags_add": ["求学"]}
+		},
+		{
+			"id": "beat_friend",
+			"title": "结交玩伴",
+			"text": "{name}交到了无话不谈的玩伴。",
+			"age_min": 6,
+			"age_max": 18,
+			"weight": 10,
+			"effects": {"mood": 5, "opinion_to_player": 3, "world_tag": "情谊", "world_tag_heat": 1.5}
+		},
+		{
+			"id": "beat_first_love",
+			"title": "初恋",
+			"text": "{name}第一次喜欢上一个人，连走路都变得轻快。",
+			"age_min": 14,
+			"age_max": 28,
+			"weight": 10,
+			"effects": {"mood": 8, "opinion_to_player": 5}
+		},
+		{
+			"id": "beat_work",
+			"title": "立业",
+			"text": "{name}找到了一份可以养活自己的活计。",
+			"age_min": 18,
+			"age_max": 40,
+			"weight": 10,
+			"effects": {"wealth": 10, "mood": 3, "flags_add": ["立业"]}
+		},
+		{
+			"id": "beat_move_city",
+			"title": "离乡",
+			"text": "{name}收拾行李去了更大的城市，想看看能不能活出另一种样子。",
+			"age_min": 18,
+			"age_max": 35,
+			"weight": 8,
+			"effects": {"wealth": 8, "mood": -3, "world_tag": "流动", "world_tag_heat": 1.5}
+		},
+		{
+			"id": "beat_marry",
+			"title": "成家",
+			"text": "{name}结婚了，院子里挂起了红纸。",
+			"age_min": 22,
+			"age_max": 42,
+			"weight": 9,
+			"conditions": {"opinion_to_player_min": 10},
+			"effects": {"mood": 10, "opinion_to_player": 5, "flags_add": ["成家"], "world_tag": "喜事", "world_tag_heat": 2},
+			"player_event_kind": "wedding"
+		},
+		{
+			"id": "beat_child",
+			"title": "为人父母",
+			"text": "{name}有了孩子，夜里常常睡不安稳。",
+			"age_min": 26,
+			"age_max": 45,
+			"weight": 9,
+			"conditions": {"flags_required": ["成家"]},
+			"effects": {"mood": 8, "wealth": -8, "opinion_to_player": 3, "flags_add": ["为人父母"], "world_tag": "团圆", "world_tag_heat": 1.5}
+		},
+		{
+			"id": "beat_promotion",
+			"title": "升迁",
+			"text": "{name}被委以重任，名字开始被更多人记住。",
+			"age_min": 28,
+			"age_max": 55,
+			"weight": 8,
+			"conditions": {"traits_min": {"ambition": 55}},
+			"effects": {"wealth": 15, "mood": 6, "world_tag": "兴旺", "world_tag_heat": 2}
+		},
+		{
+			"id": "beat_startup",
+			"title": "冒险创业",
+			"text": "{name}把积蓄押在一件没人看好的事情上。",
+			"age_min": 26,
+			"age_max": 50,
+			"weight": 7,
+			"conditions": {"traits_min": {"risk": 60}},
+			"effects": {"wealth": -10, "mood": 5, "world_tag": "冒险", "world_tag_heat": 2}
+		},
+		{
+			"id": "beat_bankrupt",
+			"title": "破产",
+			"text": "{name}赔光了本钱，整条街都听见了催债的声音。",
+			"age_min": 30,
+			"age_max": 60,
+			"weight": 6,
+			"conditions": {"traits_min": {"risk": 50}},
+			"effects": {"wealth": -25, "mood": -15, "opinion_to_player": -3, "world_tag": "经济低迷", "world_tag_heat": 2}
+		},
+		{
+			"id": "beat_illness",
+			"title": "病倒",
+			"text": "{name}病倒了，在床上躺了很久。",
+			"age_min": 35,
+			"age_max": 75,
+			"weight": 5,
+			"once": false,
+			"cooldown": 8,
+			"effects": {"health": -15, "mood": -8, "world_tag": "疾病", "world_tag_heat": 2},
+			"player_event_kind": "visit"
+		},
+		{
+			"id": "beat_betrayal",
+			"title": "背叛",
+			"text": "{name}在背后捅了熟人一刀，关系彻底破裂。",
+			"age_min": 25,
+			"age_max": 60,
+			"weight": 6,
+			"conditions": {"opinion_to_player_max": -10},
+			"effects": {"mood": -10, "opinion_to_player": -10, "world_tag": "纷争", "world_tag_heat": 2},
+			"player_event_kind": "betrayal"
+		},
+		{
+			"id": "beat_reconcile",
+			"title": "和解",
+			"text": "{name}主动低头，和多年的旧怨握手言和。",
+			"age_min": 28,
+			"age_max": 70,
+			"weight": 6,
+			"conditions": {"opinion_to_player_min": 30},
+			"effects": {"mood": 8, "opinion_to_player": 5, "world_tag": "和睦", "world_tag_heat": 2}
+		},
+		{
+			"id": "beat_midlife",
+			"title": "中年危机",
+			"text": "{name}忽然觉得前半生像一场没醒的梦。",
+			"age_min": 38,
+			"age_max": 55,
+			"weight": 7,
+			"effects": {"mood": -8, "wealth": -5}
+		},
+		{
+			"id": "beat_retire",
+			"title": "退休",
+			"text": "{name}放下了手里的活，开始在院子里晒太阳。",
+			"age_min": 58,
+			"age_max": 75,
+			"weight": 9,
+			"effects": {"mood": 6, "flags_add": ["退休"], "world_tag": "安稳", "world_tag_heat": 1.5}
+		},
+		{
+			"id": "beat_grandchild",
+			"title": "抱孙",
+			"text": "{name}抱上了孙辈，笑得像个孩子。",
+			"age_min": 60,
+			"age_max": 85,
+			"weight": 8,
+			"conditions": {"flags_required": ["为人父母"]},
+			"effects": {"mood": 12, "opinion_to_player": 5, "world_tag": "团圆", "world_tag_heat": 2}
+		},
+		{
+			"id": "beat_memoir",
+			"title": "写下回忆",
+			"text": "{name}开始把这一生的事写进一本旧册子。",
+			"age_min": 65,
+			"age_max": 95,
+			"weight": 6,
+			"effects": {"mood": 6, "world_tag": "故事", "world_tag_heat": 1.5}
+		},
+		{
+			"id": "beat_old_friend",
+			"title": "故人重逢",
+			"text": "{name}在街角遇见了多年未见的老朋友。",
+			"age_min": 65,
+			"age_max": 95,
+			"weight": 6,
+			"effects": {"mood": 8, "world_tag": "情谊", "world_tag_heat": 1.5}
+		},
+		{
+			"id": "beat_return_home",
+			"title": "归根",
+			"text": "{name}最终回到了出生的地方。",
+			"age_min": 30,
+			"age_max": 55,
+			"weight": 6,
+			"conditions": {"world_tags_any": ["流动"]},
+			"effects": {"mood": 10, "wealth": -5, "opinion_to_player": 4, "world_tag": "归根", "world_tag_heat": 1.5}
+		},
+		{
+			"id": "beat_mentor",
+			"title": "提携后辈",
+			"text": "{name}开始不计回报地帮助年轻人。",
+			"age_min": 30,
+			"age_max": 60,
+			"weight": 6,
+			"conditions": {"traits_min": {"kindness": 60}},
+			"effects": {"mood": 5, "world_tag": "善缘", "world_tag_heat": 2}
+		},
+		{
+			"id": "beat_loss_family",
+			"title": "丧亲",
+			"text": "{name}的亲人离世了，家里空了一间屋子。",
+			"age_min": 45,
+			"age_max": 80,
+			"weight": 7,
+			"effects": {"mood": -15, "world_tag": "哀悼", "world_tag_heat": 2},
+			"player_event_kind": "funeral"
+		},
+		{
+			"id": "beat_gamble",
+			"title": "赌一把",
+			"text": "{name}把命运押在一场看不见底的赌局上，居然赢了。",
+			"age_min": 25,
+			"age_max": 55,
+			"weight": 5,
+			"conditions": {"traits_min": {"risk": 55}},
+			"effects": {"wealth": 20, "mood": 5, "world_tag": "冒险", "world_tag_heat": 2}
+		},
+		{
+			"id": "beat_debt",
+			"title": "背债",
+			"text": "{name}欠下了一笔说不清什么时候能还完的债。",
+			"age_min": 30,
+			"age_max": 60,
+			"weight": 5,
+			"conditions": {"traits_min": {"risk": 50}},
+			"effects": {"wealth": -10, "mood": -10, "world_tag": "债务", "world_tag_heat": 2}
+		},
+		{
+			"id": "beat_daily",
+			"title": "平凡的日子",
+			"text": "{name}又度过了一个没什么波澜的年份。",
+			"age_min": 10,
+			"age_max": 100,
+			"weight": 6,
+			"once": false,
+			"cooldown": 3,
+			"effects": {"mood": 2, "world_tag": "日常", "world_tag_heat": 1}
+		}
+	]
+}

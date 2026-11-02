@@ -1,0 +1,39 @@
+﻿; DramaWorld - Godot 4.6 项目配置
+; 核心说明：所有玩法脚本通过 Autoload 单例协作；输入映射由 InputService 在运行时注册。
+
+config_version=5
+
+[application]
+
+config/name="DramaWorld"
+run/main_scene="res://scenes/main/Main.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+ConfigService="*res://scripts/autoload/config_service.gd"
+InputService="*res://scripts/autoload/input_service.gd"
+RNGService="*res://scripts/autoload/rng_service.gd"
+EventBus="*res://scripts/autoload/event_bus.gd"
+ActionLedger="*res://scripts/autoload/action_ledger.gd"
+ConsequenceLedger="*res://scripts/autoload/consequence_ledger.gd"
+HazardLedger="*res://scripts/autoload/hazard_ledger.gd"
+GameClock="*res://scripts/autoload/game_clock.gd"
+GameState="*res://scripts/autoload/game_state.gd"
+NpcWorld="*res://scripts/autoload/npc_world.gd"
+EventGenerator="*res://scripts/autoload/event_generator.gd"
+EventDirector="*res://scripts/autoload/event_director.gd"
+SaveService="*res://scripts/autoload/save_service.gd"
+GameDirector="*res://scripts/autoload/game_director.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
